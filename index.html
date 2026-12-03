@@ -1,33 +1,60 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <title>My BCIT Project</title>
-    <meta name="comp1800 template" content="My 1800 App">
-
-    <!-- Required meta tags -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-
-    <!-- Other libraries go here -->
-
+    <title>Spot the Bot</title>
+    <link rel="icon" href="images/logo.svg">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Nunito+Sans:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0..1,0">
+    <link rel="stylesheet" href="styles/style.css">
+    <script>document.documentElement.dataset.theme = localStorage.getItem("theme") || "light";</script>
+    <script type="module" src="src/main.js"></script>
 </head>
-
 <body>
+    <!-- --[ Navbar ]-- -->
+    <site-header></site-header>
 
-    <!------------------------------>
-    <!-- Your HTML Layout go here -->
-    <!------------------------------>
-    <!-- Stuff for body goes here -->
+    <main class="page wide">
+        <!-- --[ Hero ]-- -->
+        <section class="hero">
+            <img src="images/logo.svg" alt="" class="logo">
+            <h1>Spot the Bot</h1>
+            <p>Sharpen your media literacy in an age of convincing AI. Spotting deepfakes, synthetic text and AI images becomes a quick, replayable game instead of a lecture.</p>
+            <div class="actions">
+                <a href="login.html" class="btn">Get Started <i class="icon">arrow_forward</i></a>
+                <a href="#how" class="btn ghost">How it works</a>
+            </div>
+        </section>
 
+        <!-- --[ How it works ]-- -->
+        <section id="how" class="features">
+            <div><i class="icon">image_search</i><h3>Real or AI?</h3><p>Two pictures or texts, one was made by AI. Pick the bot.</p></div>
+            <div><i class="icon">school</i><h3>Learn every round</h3><p>Each answer shows the clues, so you get sharper every time.</p></div>
+            <div><i class="icon">group</i><h3>Play with friends</h3><p>Add friends and chat about what fooled you.</p></div>
+        </section>
 
-    <!---------------------------------------------->
-    <!-- Your own JavaScript functions go here    -->
-    <!---------------------------------------------->
+        <!-- --[ Survey ]-- -->
+        <section class="stack">
+            <h2 class="center">How do people feel about AI?</h2>
+            <div class="quotes">
+                <figure class="card">
+                    <blockquote>"I think AI can be a really useful tool, but it can also potentially cause harm, especially for older generations or people who aren't very familiar with how AI works. It can be difficult to tell what's real and what's AI-generated, which could lead to misinformation and the spread of false news."</blockquote>
+                    <figcaption>Student at BCIT</figcaption>
+                </figure>
+                <figure class="card">
+                    <blockquote>"Clutch for school but annoying when trying to enjoy life."</blockquote>
+                    <figcaption>Anonymous student</figcaption>
+                </figure>
+                <figure class="card">
+                    <blockquote>"I think AI is very helpful in every way, can be slightly negative if used inappropriately."</blockquote>
+                    <figcaption>Anonymous student</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
 
-    <!-- Link to scripts of your own -->
-    <!-- <script type="module" src="./src/main.js"></script> -->
-
+    <!-- --[ Bottom nav ]-- -->
+    <site-nav></site-nav>
 </body>
-
 </html>

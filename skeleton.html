@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Page · Spot the Bot</title>
+    <link rel="icon" href="images/logo.svg">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Nunito+Sans:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0..1,0">
+    <link rel="stylesheet" href="styles/style.css">
+    <script>document.documentElement.dataset.theme = localStorage.getItem("theme") || "light";</script>
+    <script type="module" src="src/main.js"></script>
+</head>
+<body>
+    <!-- --[ Navbar ]-- -->
+    <site-header back="landing.html">Page</site-header>
+
+    <main class="page narrow">
+        <!-- --[ Title ]-- -->
+        <section class="page-head">
+            <span class="badge"><i class="icon">star</i></span>
+            <h1>Page</h1>
+            <p class="muted">A short line about this page.</p>
+        </section>
+
+        <!-- --[ Content ]-- -->
+        <section class="card stack">
+            <p>Content goes here.</p>
+        </section>
+    </main>
+
+    <!-- --[ Bottom nav ]-- -->
+    <site-nav></site-nav>
+</body>
+</html>

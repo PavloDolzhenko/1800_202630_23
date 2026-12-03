@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tips · Spot the Bot</title>
+    <link rel="icon" href="images/logo.svg">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Nunito+Sans:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0..1,0">
+    <link rel="stylesheet" href="styles/style.css">
+    <script>document.documentElement.dataset.theme = localStorage.getItem("theme") || "light";</script>
+    <script type="module" src="src/main.js"></script>
+</head>
+<body>
+    <!-- --[ Navbar ]-- -->
+    <site-header back="activities.html">Tips</site-header>
+
+    <main class="page wide">
+        <!-- --[ Title ]-- -->
+        <section class="page-head">
+            <span class="badge"><i class="icon">lightbulb</i></span>
+            <h1>How to tell AI from real life</h1>
+            <p class="muted">AI often looks a little too perfect. Here's what to look for.</p>
+        </section>
+
+        <!-- --[ Tips ]-- -->
+        <section class="grid big">
+            <article class="card tile">
+                <img src="images/tipsPeople.jpg" alt="An AI generated portrait">
+                <div>
+                    <span class="chip"><i class="icon">smart_toy</i>Made by AI</span>
+                    <h3>People</h3>
+                    <p>Look closely at body parts, especially hands. Skin can look too glossy, the background is often blurred, and the eyes can feel empty. Some people call them "dead eyes". If someone looks too perfect, be suspicious.</p>
+                </div>
+            </article>
+            <article class="card tile">
+                <img src="images/tipsTextImages.jpg" alt="An AI generated poster with unreadable text">
+                <div>
+                    <span class="chip"><i class="icon">smart_toy</i>Made by AI</span>
+                    <h3>Text in images</h3>
+                    <p>Gibberish letters, like the <a href="https://en.wikipedia.org/wiki/File:Sgapage.gif" target="_blank">Minecraft enchanting table</a>, are a big giveaway. This is getting harder to spot as AI improves, and many AI posters now have readable words.</p>
+                </div>
+            </article>
+            <article class="card tile">
+                <img src="images/tipsText.png" alt="A paragraph of AI generated writing">
+                <div>
+                    <span class="chip"><i class="icon">smart_toy</i>Made by AI</span>
+                    <h3>Written text</h3>
+                    <p>AI loves buzzwords, sass and clichés like "But here's the thing", "And honestly?" and "Hot take:". Detectors like GPTZero help too. <a href="https://huntingthemuse.net/library/how-to-tell-if-writing-is-ai" target="_blank">More writing tips</a>.</p>
+                </div>
+            </article>
+            <article class="card tile">
+                <img src="images/ai01.jpg" alt="An AI generated landscape">
+                <div>
+                    <span class="chip"><i class="icon">smart_toy</i>Made by AI</span>
+                    <h3>Backgrounds and textures</h3>
+                    <p>Wood grain, sand and stone look too even. Water can be glassy and still, shadows may not match the light, and reflections can be off. Watch for things that are out of place or couldn't work.</p>
+                </div>
+            </article>
+        </section>
+
+        <!-- --[ Sources ]-- -->
+        <section class="card stack">
+            <h3>Sources</h3>
+            <ul class="steps">
+                <li><a href="https://www.bbc.co.uk/bitesize/articles/z6s4239" target="_blank">BBC Bitesize: How to spot AI</a></li>
+                <li><a href="https://www.getcybersafe.gc.ca/en/resources/recognize-artificial-intelligence-ai-9-ways-spot-ai-content-online" target="_blank">Get Cyber Safe: 9 ways to spot AI content</a></li>
+                <li><a href="https://huntingthemuse.net/library/how-to-tell-if-writing-is-ai" target="_blank">Hunting the Muse: How to tell if writing is AI</a></li>
+                <li><a href="https://www.cunastrategicservices.com/content/do-you-know-how-to-spot-ai-generated-images" target="_blank">CUNA: Do you know how to spot AI images?</a></li>
+                <li>Kamali, N., Nakamura, K., Chatzimparmpas, A., Hullman, J. &amp; Groh, M. (2024). How to Distinguish AI-Generated Images from Authentic Photographs. arXiv:2406.08651.</li>
+            </ul>
+        </section>
+    </main>
+
+    <!-- --[ Bottom nav ]-- -->
+    <site-nav></site-nav>
+</body>
+</html>

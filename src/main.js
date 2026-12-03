@@ -1,10 +1,13 @@
-// import 'bootstrap/dist/css/bootstrap.min.css';
-// import 'bootstrap';
+import "./theme.js";
+import "./nav.js";
+import { auth } from "./firebaseConfig.js";
+import { onAuthStateChanged } from "firebase/auth";
 
-// If you have custom global styles, import them as well:
-// import '../styles/style.css';
+// --[ Send logged in users from index to landing ]--
+const onIndexPage = location.pathname.endsWith("index.html") || location.pathname.endsWith("/");
 
-function sayHello() {
-
+if (onIndexPage) {
+    onAuthStateChanged(auth, (user) => {
+        if (user) location.href = "landing.html";
+    });
 }
-// document.addEventListener('DOMContentLoaded', sayHello);

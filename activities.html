@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Activities · Spot the Bot</title>
+    <link rel="icon" href="images/logo.svg">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Nunito+Sans:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0..1,0">
+    <link rel="stylesheet" href="styles/style.css">
+    <script>document.documentElement.dataset.theme = localStorage.getItem("theme") || "light";</script>
+    <script type="module" src="src/main.js"></script>
+</head>
+<body>
+    <!-- --[ Navbar ]-- -->
+    <site-header back="landing.html">Activities</site-header>
+
+    <main class="page narrow">
+        <!-- --[ Title ]-- -->
+        <section class="page-head">
+            <span class="badge"><i class="icon">stadia_controller</i></span>
+            <h1>Activities</h1>
+            <p class="muted">Pick a mode and start spotting.</p>
+        </section>
+
+        <!-- --[ Modes ]-- -->
+        <section class="list">
+            <a href="game.html?mode=classic" class="row">
+                <span class="badge sm"><i class="icon">robot_2</i></span>
+                <span class="grow"><strong>Classic</strong><small>Get 4 right before you miss 2.</small></span>
+                <i class="icon">chevron_right</i>
+            </a>
+            <a href="game.html?mode=practice" class="row">
+                <span class="badge sm"><i class="icon">all_inclusive</i></span>
+                <span class="grow"><strong>Practice</strong><small>No limits, stop whenever you want.</small></span>
+                <i class="icon">chevron_right</i>
+            </a>
+            <a href="game.html?mode=timed" class="row">
+                <span class="badge sm"><i class="icon">timer</i></span>
+                <span class="grow"><strong>Timed</strong><small>Get as many as you can in 30 seconds.</small></span>
+                <i class="icon">chevron_right</i>
+            </a>
+        </section>
+
+        <!-- --[ Tips ]-- -->
+        <a href="tips.html" class="row tip">
+            <span class="badge sm"><i class="icon">lightbulb</i></span>
+            <span class="grow"><strong>New here?</strong><small>Read the tips before you play.</small></span>
+            <i class="icon">chevron_right</i>
+        </a>
+    </main>
+
+    <!-- --[ Bottom nav ]-- -->
+    <site-nav></site-nav>
+</body>
+</html>
